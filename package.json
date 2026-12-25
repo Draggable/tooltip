@@ -118,5 +118,8 @@
   },
   "dependencies": {
     "vite-plugin-css-injected-by-js": "^3.5.2"
+  },
+  "overrides": {
+    "domutils": "4.1.0"
   }
 }
